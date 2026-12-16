@@ -1,23 +1,19 @@
-#Please write a program which asks the user to choose between addition and removal. 
-#Depending on the choice, the program adds an item to or removes an item from the end of a list. 
-#The item that is added must always be one greater than the last item in the list. 
-#The first item to be added must be 1.
-#The list is printed out in the beginning and after each operation. Have a look at the example execution below:
+#Please write a program which asks the user for words. 
+#If the user types in a word for the second time, 
+#the program should print out the number of different words typed in, and exit.
+
+#create a lisy
+#ask the user for a word
+#add the word to a list
+#if the word in a lsit appears twice :
+# print the words in a lsit and exit
 
 myList = []
 
-
-
 while True:
-    additionOrRemoval = input("Do you want addition or removal?: ")
-   
-    if additionOrRemoval == "d":
-        toBeAdded = 0
-        toBeAdded += 1
-        myList.append(toBeAdded)
-        print(myList)
-    if len(myList) == 0:
-         break
-    elif: 
-           toBeRemoved = 0
-           myList.remove(toBeRemoved)
+    newWord = input("Please enter a word: ")
+    if newWord in myList:
+     print(myList)
+     break
+    else:
+        myList.append(newWord)
