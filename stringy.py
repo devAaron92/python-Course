@@ -14,11 +14,13 @@ def line(number,stringy):
 #Copy your solution to that exercise above the code for this exercise. Please don't change anything in the line function.
 #Some examples:
 
-def squareOfhashes(length):
-    var = length
-    while var <= length and var > 0:
-        var -= 1
-        line(length,"#")
-        
 
-squareOfhashes(5)
+def triangle(width):
+     var = 1
+     while var <= width and var >= 0:
+          line(var,"?")
+          var += 1
+        
+               
+
+triangle(10)
