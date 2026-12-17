@@ -1,15 +1,6 @@
-#Please write a program which asks the user to type in values and adds them to a list. 
-#After each addition, the list is printed out in two different ways:
-#The program exits when the user types in 0
+#Please write a function named length which takes a list as its argument and returns the length of the list.
 
-myList = []
-myList2 = []
-while True:
-    numberToBeAdded = int(input("Please give me a value: "))
-    if numberToBeAdded == 0:
-        break
-    myList.append(numberToBeAdded)
-    print(myList)
-    myList2 = myList.copy()
-    myList2.sort()
-    print(myList2)
+def length(myList = []):
+    return len(myList)
+
+length([1,2,3,4,5])
