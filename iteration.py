@@ -3,9 +3,10 @@
 #The numbers in the list specify how many stars each line should contain.
 
 
+def listOfStars(myIntegers):
+    
+    for i in myIntegers: 
+        print(i * "*")
 
-positiveInt = int(input("Give me a positive int: "))
 
-for i in range(-4,5,1):
-    if i != 0:
-        print(i)
+listOfStars([1,2,4,6,3,7])
