@@ -4,13 +4,15 @@
 
 def mostCommonCharacter(stringy):
     highestCount = 0
+    highestIndex = 0
     for i in range(len(stringy)):
-        if stringy.count[i] > highestCount:
-            highestCount = stringy.count(i)
-            print(f[stringy[i]])
-    return highestCount
+        if stringy.count(stringy[i]) > highestCount:
+            highestCount = stringy.count(stringy[i])
+            highestIndex = i
+            
+    return stringy[highestIndex]
     
-
+print(mostCommonCharacter("deez nuts"))
        
     
-    
+#find where the index of the highest count is
