@@ -1,22 +1,16 @@
-#Please write a function named everything_reversed, which takes a list of strings as its argument. 
-#The function returns a new list with all of the items on the original list reversed. Also the order of items should be reversed on the new list.
-#An example of how the function should work:
+#Please write a function named most_common_character, which takes a string argument. 
+##The function returns the character which has the most occurrences within the string. 
+#If there are many characters with equally many occurrences, the one which appears first in the string should be returned.
 
-def reverseString(listOfStrings):
-    listOfNewStrings = []
-    reversedString = ''
+def mostCommonCharacter(stringy):
+    highestCount = 0
+    for i in range(len(stringy)):
+        if stringy.count[i] > highestCount:
+            highestCount = stringy.count(i)
+            print(f[stringy[i]])
+    return highestCount
+    
 
-    for i in range(len(listOfStrings)-1, -1, -1):
-     listOfNewStrings.append(listOfStrings[i])
-     reversedString = listOfStrings[i]
-     for j in range(len(reversedString)-1,-1,-1):
-        
-     
-
-print(reverseString(['apple', 'banana', 'computer', 'python', 'electronics', 'keyboard', 'monitor']))
-
-
-#reversedString = ("Happy happy birthday!")
-
-#or i in range(len(reversedString)-1,-1,-1):
- #   print(reversedString[i])
+       
+    
+    
