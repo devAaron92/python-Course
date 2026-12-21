@@ -37,7 +37,11 @@
 #The string method split will chop the input up nicely. You will find more information by searching for python string split online.
 
 while True:
-   examGradeAndPoints = input("What is the number of ecercises you have completed and what is your exam score?")
+   print("exam points and ecescies completed")
+   examGradeAndPoints = examGradeAndPoints.split()
+   examGrade = int(examGradeAndPoints[0])
+   exercisePoints = int(examGradeAndPoints[1])
+   exerciseScore = exercisePoints // 10
    userInput = input("")
    if userInput == " ":
       break
