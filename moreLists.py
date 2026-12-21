@@ -1,13 +1,25 @@
-#ease write a function named count_matching_elements(my_matrix: list, element: int), 
-#which takes a two-dimensional array of integers and a single integer value as its arguments. 
-#The function then counts how many elements within the matrix match the argument value.
-#An example of how the function should work:
+# a game of Go two players take turns to place black and white stones on a game board. 
+#The winner is the player who manages to encircle a bigger area on the board with their own game pieces.
+#Please write a function named who_won(game_board: list), which takes a two-dimensional array as its argument. 
+#The array consists of integer values, which represent the following situations:
+#0: empty square
+#1: player 1 game piece
+#2: player 2 game piece
+#The scoring rules of Go can be quite complex, but in this exercise it is enough to compare the number of pieces each player has on the game board. Also, the size of the game board is not limited.
 
-def matchingElements(arrayList,inty):
-    counter = 0
-    for i in range(len(arrayList)):
-    
-        for j in range(len(arrayList[i])):
-            if arrayList[i][j] == inty:
-                counter += 1
-                
+#The function should return the value 1 if player 1 won, and the value 2 if player 2 won. If both players have the same number of pieces on the board, the function should return the value 0.
+
+def whoWon(gameBoard: list):
+    player1Score = 0
+    player2score = 0
+    for i in range(len(gameBoard)):
+        for j in range(len(gameBoard[i])):
+            if gameBoard[i][j] == 1:
+                player1Score +=1
+            elif gameBoard[i][j] == 2: 
+                player2score +=1
+    if player1Score > player2score:
+        return 1
+    elif player1Score == player2score: 
+        return 0
+    else: return 2
