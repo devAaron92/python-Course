@@ -1,19 +1,13 @@
-#Please write a function named row_correct(sudoku: list, row_no: int), 
-#which takes a two-dimensional array representing a sudoku grid, 
-#and an integer referring to a single row, as its arguments. Rows are indexed from 0.
-#The function should return True or False, depending on whether the row is filled in correctly 
-#that is, whether it contains each of the numbers 1 to 9 at most once.
+#Please write a function named column_correct(sudoku: list, column_no: int), 
+#hich takes a two-dimensional array representing a sudoku grid, 
+#and an integer referring to a single column, as its arguments. Columns are indexed from 0.
+#the function should return True or False, depending on whether the column is filled in correctly, 
+# that is, whether it contains each of the numbers 1 to 9 at most once.
 
-def rowCorrect(suokuGrid,row_no): 
-    row = suokuGrid[row_no]
-    for i in range(len(row)):
-        if row[i] < 1 or row[i]> 9:
-            return False
-        for j in range(len(row)):
-            if i!=j:
-                if row[i] == row[j]:
-                    return False
-    return True
-
-
-
+def column_correct(sudoku: list, column_no: int):
+    for i in range(len(sudoku)):
+        number = 
+        for j in range(len(sudoku)):
+            if i != j:
+                if sudoku[i][column_no] ==  sudoku[j][column_no]:
+return False
