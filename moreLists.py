@@ -3,9 +3,35 @@
 #The function should print out the grid in the format specified in the examples below.
 #he function add_number(sudoku: list, row_no: int, column_no: int, number:int) 
 #takes a two-dimensional array representing a sudoku grid, two integers referring 
-#to the row and column indexes of a single square, and a single digit between 1 and 9, as its arguments. The function should add the digit to the specified location in the grid.
+#to the row and column indexes of a single square, and a single digit between 1 and 9, as its arguments. 
+# The function should add the digit to the specified location in the grid.
 
-def remove_Smallest(numbers: list):
-        numbers.sorted()
-        numbers.pop(0)
+
+
+def printSudoku(sudoku: list):
+    print(sudoku)
+
+
+    
+    
+def addNumber(sudoku: list, rowNo: int, columnNo: int, number: int):
+        sudoku[rowNo][columnNo] = number
+    
+
+
+sudList = [
+    [1, 0, 3, 0],
+    [0, 2, 0, 4],
+    [3, 0, 1, 0],
+    [0, 4, 0, 2]
+]
+
+addNumber(sudList, 1, 2, 7)
+
+printSudoku(sudList)
+
+
+
+
+
     
