@@ -1,13 +1,13 @@
-#Please write a function named column_correct(sudoku: list, column_no: int), 
-#hich takes a two-dimensional array representing a sudoku grid, 
-#and an integer referring to a single column, as its arguments. Columns are indexed from 0.
-#the function should return True or False, depending on whether the column is filled in correctly, 
-# that is, whether it contains each of the numbers 1 to 9 at most once.
+#Please write a function named double_items(numbers: list), which takes a list of integers as its argument.
+#The function should return a new list, which contains all values from the original list doubled. 
+#The function should not change the original list.
 
-def column_correct(sudoku: list, column_no: int):
-    for i in range(len(sudoku)):
-        number = 
-        for j in range(len(sudoku)):
-            if i != j:
-                if sudoku[i][column_no] ==  sudoku[j][column_no]:
-return False
+
+def doubleItems(numbers:list):
+    newList = []
+    
+    for i in range(len(numbers)):
+        newList.append(numbers[i])
+        newList[i] *= 2
+        
+    return newList
